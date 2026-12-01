@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOIDSTORM — Neon Arena Survival</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #030309;
+    overflow: hidden;
+    font-family: "Courier New", monospace;
+  }
+  #wrap {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at center, #0a0a24 0%, #030309 70%);
+  }
+  canvas {
+    display: block;
+    width: min(100vw, 160vh);
+    height: min(62.5vw, 100vh);
+    image-rendering: auto;
+    cursor: crosshair;
+    box-shadow: 0 0 60px rgba(0, 240, 255, 0.15), 0 0 120px rgba(255, 43, 214, 0.10);
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
